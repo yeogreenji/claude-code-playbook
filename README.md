@@ -39,6 +39,17 @@ The hooks ship with a test script that feeds them sample tool calls and checks t
 ./tests/test-hooks.sh   # 16 passed, 0 failed
 ```
 
+## Pro edition
+
+Want it installed and verified for you? **[Claude Code Playbook Pro](https://jihyunan.gumroad.com/l/claude-code-playbook-pro)** ($29) adds:
+
+- `install.sh`: one command, detects your stack and test command, merges into an existing `settings.json` without touching your own hooks (backup kept)
+- `doctor.sh`: finds broken hook paths, invalid JSON, tracked `.env` files, slow or failing tests
+- 10 hooks (7 more: secret scan before commit, run tests when the agent stops, block commits to main, block `--no-verify`, migration guard, session context, notifications)
+- `CLAUDE.md` templates for Next.js, React + Vite, Django, FastAPI, Go, Rust, Java/Spring, monorepo
+- 12 subagents, 10 skills, 6 slash commands, a 12-page workflow guide
+- 65 automated checks on the hooks and installer
+
 ## Why these defaults
 
 - **Hooks over instructions.** A rule in `CLAUDE.md` can be forgotten in a long session; a `PreToolUse` hook that exits with code 2 cannot. Put "never do X" rules in hooks.
