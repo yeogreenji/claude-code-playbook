@@ -15,7 +15,18 @@ Copy-paste configuration for **Claude Code** and other AI coding agents: `CLAUDE
 | [`commands/`](commands) | Slash commands: `/plan`, `/fix-issue`, `/catchup` | `.claude/commands/` |
 | [`prompts/`](prompts) | Prompts for planning, test-first fixes, getting unstuck | paste into chat |
 
-## Quick start (2 minutes)
+## Install as a plugin (1 minute)
+
+In Claude Code:
+
+```
+/plugin marketplace add yeogreenji/claude-code-playbook
+/plugin install claude-code-playbook@claude-code-playbook
+```
+
+This enables the hooks, subagents, skills and commands for your sessions. The `CLAUDE.md` templates and prompts are not part of the plugin; copy those by hand (below).
+
+## Quick start: copy files (2 minutes)
 
 ```bash
 # from your project root

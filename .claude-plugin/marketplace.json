@@ -1,0 +1,13 @@
+{
+  "name": "claude-code-playbook",
+  "owner": { "name": "yeogreenji", "url": "https://github.com/yeogreenji" },
+  "plugins": [
+    {
+      "name": "claude-code-playbook",
+      "source": "./",
+      "description": "Safety hooks, review/test/debug subagents, PR review and release-notes skills, and planning commands for Claude Code.",
+      "version": "1.0.0",
+      "category": "development"
+    }
+  ]
+}

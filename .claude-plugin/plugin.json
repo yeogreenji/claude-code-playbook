@@ -1,0 +1,10 @@
+{
+  "name": "claude-code-playbook",
+  "version": "1.0.0",
+  "description": "Safety hooks (block edits to secrets/lockfiles, block dangerous shell commands, auto-format), a code reviewer, test writer and debugger subagent, PR review and release-notes skills, and /plan, /fix-issue, /catchup commands.",
+  "author": { "name": "yeogreenji", "url": "https://github.com/yeogreenji" },
+  "homepage": "https://github.com/yeogreenji/claude-code-playbook",
+  "repository": "https://github.com/yeogreenji/claude-code-playbook",
+  "license": "MIT",
+  "keywords": ["hooks", "safety", "code-review", "subagents", "skills", "workflow"]
+}
