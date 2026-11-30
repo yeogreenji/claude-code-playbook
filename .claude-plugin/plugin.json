@@ -1,5 +1,5 @@
 {
-  "name": "agent-guardrails",
+  "name": "greenji-guardrails",
   "version": "1.0.0",
   "description": "Safety hooks (block edits to secrets/lockfiles, block dangerous shell commands, auto-format), a code reviewer, test writer and debugger subagent, PR review and release-notes skills, and /plan, /fix-issue, /catchup commands.",
   "author": {

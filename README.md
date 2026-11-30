@@ -21,10 +21,12 @@ In Claude Code:
 
 ```
 /plugin marketplace add yeogreenji/claude-code-playbook
-/plugin install agent-guardrails@yeogreenji
+/plugin install greenji-guardrails@yeogreenji      # hooks + subagents + skills + commands
+# or, without hooks:
+/plugin install greenji-dev-playbook@yeogreenji
 ```
 
-This enables the hooks, subagents, skills and commands for your sessions. The `CLAUDE.md` templates and prompts are not part of the plugin; copy those by hand (below).
+This enables the hooks (guardrails only), subagents, skills and commands for your sessions. The `CLAUDE.md` templates and prompts are not part of the plugin; copy those by hand (below).
 
 ## Quick start: copy files (2 minutes)
 

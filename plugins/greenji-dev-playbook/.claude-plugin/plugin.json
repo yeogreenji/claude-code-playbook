@@ -1,0 +1,10 @@
+{
+  "name": "greenji-dev-playbook",
+  "version": "1.0.0",
+  "description": "Review, test and debug subagents, PR review and release-notes skills, and /plan, /fix-issue and /catchup commands for a plan, test-first, review workflow.",
+  "author": { "name": "yeogreenji", "url": "https://github.com/yeogreenji" },
+  "homepage": "https://github.com/yeogreenji/claude-code-playbook",
+  "repository": "https://github.com/yeogreenji/claude-code-playbook",
+  "license": "MIT",
+  "keywords": ["code-review", "testing", "debugging", "workflow", "subagents", "release-notes"]
+}

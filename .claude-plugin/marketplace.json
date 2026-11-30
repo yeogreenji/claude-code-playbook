@@ -6,9 +6,16 @@
   },
   "plugins": [
     {
-      "name": "agent-guardrails",
+      "name": "greenji-dev-playbook",
+      "source": "./plugins/greenji-dev-playbook",
+      "description": "Review, test and debug subagents, PR review and release-notes skills, and planning commands.",
+      "version": "1.0.0",
+      "category": "development"
+    },
+    {
+      "name": "greenji-guardrails",
       "source": "./",
-      "description": "Safety hooks, review/test/debug subagents, PR review and release-notes skills, and planning commands for Claude Code.",
+      "description": "Everything in greenji-dev-playbook plus safety hooks that block edits to secrets and lockfiles, block dangerous shell commands, and auto-format on edit.",
       "version": "1.0.0",
       "category": "development"
     }
