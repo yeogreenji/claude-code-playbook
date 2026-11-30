@@ -1,13 +1,17 @@
 {
-  "name": "claude-code-playbook",
-  "owner": { "name": "yeogreenji", "url": "https://github.com/yeogreenji" },
+  "name": "yeogreenji",
+  "owner": {
+    "name": "yeogreenji",
+    "url": "https://github.com/yeogreenji"
+  },
   "plugins": [
     {
-      "name": "claude-code-playbook",
+      "name": "agent-guardrails",
       "source": "./",
       "description": "Safety hooks, review/test/debug subagents, PR review and release-notes skills, and planning commands for Claude Code.",
       "version": "1.0.0",
       "category": "development"
     }
-  ]
+  ],
+  "description": "Tested guardrail hooks, subagents, skills and commands for AI coding agents."
 }

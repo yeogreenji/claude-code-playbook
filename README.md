@@ -21,7 +21,7 @@ In Claude Code:
 
 ```
 /plugin marketplace add yeogreenji/claude-code-playbook
-/plugin install claude-code-playbook@claude-code-playbook
+/plugin install agent-guardrails@yeogreenji
 ```
 
 This enables the hooks, subagents, skills and commands for your sessions. The `CLAUDE.md` templates and prompts are not part of the plugin; copy those by hand (below).
