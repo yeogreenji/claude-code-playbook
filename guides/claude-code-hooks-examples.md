@@ -1,3 +1,8 @@
+---
+title: "Claude Code hooks: 8 copy-paste examples"
+description: "Copy-paste Claude Code hooks that block edits to .env files and lockfiles, dangerous shell commands, commits on main and leaked API keys, with settings.json wiring and tests."
+---
+
 # Claude Code hooks: 8 copy-paste examples that block mistakes before they happen
 
 Hooks are shell commands Claude Code runs at fixed points in a session. They are the one place where a rule is **enforced**, not just requested: a `PreToolUse` hook that exits with code `2` stops the tool call, and whatever the hook printed to stderr is shown to Claude so it can change course.

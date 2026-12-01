@@ -1,0 +1,12 @@
+title: Claude Code Playbook
+description: Copy-paste CLAUDE.md templates, tested safety hooks, subagents, skills and guides for Claude Code and other AI coding agents. Unofficial.
+url: https://yeogreenji.github.io
+baseurl: /claude-code-playbook
+theme: jekyll-theme-primer
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+exclude:
+  - tests
+  - plugins
+  - "*.sh"

@@ -1,3 +1,8 @@
+---
+title: "CLAUDE.md for Next.js App Router: a template that works"
+description: "A short CLAUDE.md template for Next.js App Router projects with the rules AI coding agents get wrong: use client, server-only, NEXT_PUBLIC_ and build checks."
+---
+
 # A CLAUDE.md for Next.js (App Router) that actually changes what Claude does
 
 Most `CLAUDE.md` files are too long and too generic. Claude reads the file at the start of every session, so every line costs context, and generic advice ("write clean code") changes nothing. What helps is **exact commands** and **rules specific to your stack** that a capable developer new to the repo would get wrong.
