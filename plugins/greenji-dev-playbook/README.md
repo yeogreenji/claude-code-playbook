@@ -15,7 +15,7 @@ A small, focused workflow plugin for Claude Code: plan first, fix with a failing
 | Command | /fix-issue | Reads an issue (via `gh issue view` when given a number), writes a failing test, edits the code to fix it, and summarizes the root cause. |
 | Command | /catchup | Summarizes the current branch so a new session can continue. |
 
-Everything is plain Markdown instructions; the plugin ships no scripts, hooks or MCP servers. The subagents and commands act through Claude Code's built-in tools, so they can read and edit files in your project and run shell commands (git, your test command, `gh`) under your normal Claude Code permission settings. Nothing in this plugin is read-only by itself: use your permission rules to limit what runs without asking.
+Everything is plain Markdown instructions; the plugin ships no scripts, hooks or MCP servers. The subagents and commands act through Claude Code's built-in tools, so they can read and edit files in your project and run shell commands (git, your test command, `gh`) under your normal Claude Code permission settings. No component is limited to reading: use your permission rules to limit what runs without asking.
 
 ## More
 
