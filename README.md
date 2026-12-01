@@ -88,6 +88,7 @@ Want it installed and verified for you? **[Claude Code Playbook Pro](https://jih
 - [Claude Code skills: how SKILL.md works, with 5 examples](guides/claude-code-skills-examples.md)
 - [Claude Code MCP setup: add, share and secure MCP servers](guides/claude-code-mcp-setup.md)
 - [Claude Code hooks not working? 10 causes and fixes](guides/claude-code-hooks-not-working.md)
+- [Make Claude Code run your tests before it says done (Stop hook)](guides/claude-code-stop-hook-run-tests.md)
 
 ## Why these defaults
 
