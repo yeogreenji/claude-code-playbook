@@ -4,6 +4,9 @@ Copy-paste configuration for **Claude Code** and other AI coding agents: `CLAUDE
 
 > Unofficial. Not affiliated with or endorsed by Anthropic.
 
+**New here?** Start with the [guides](#guides): hooks, permissions, CLAUDE.md, skills, subagents, slash commands and MCP setup.
+**Want the full setup in one command?** [Claude Code Playbook Pro ($29)](https://jihyunan.gumroad.com/l/claude-code-playbook-pro): 10 tested hooks, 12 subagents, 10 skills, 8 stack templates and an installer that merges into your existing `settings.json`.
+
 ## What's inside
 
 | Folder | What it is | Where it goes in your project |
@@ -73,6 +76,8 @@ Want it installed and verified for you? **[Claude Code Playbook Pro](https://jih
 - [Claude Code custom slash commands: 7 examples](guides/claude-code-slash-commands-examples.md)
 - [Claude Code permissions: a settings.json allow and deny list](guides/claude-code-permissions-settings.md)
 - [CLAUDE.md best practices and a template](guides/claude-md-best-practices.md)
+- [Claude Code skills: how SKILL.md works, with 5 examples](guides/claude-code-skills-examples.md)
+- [Claude Code MCP setup: add, share and secure MCP servers](guides/claude-code-mcp-setup.md)
 
 ## Why these defaults
 
