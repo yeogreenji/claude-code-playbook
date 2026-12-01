@@ -15,9 +15,17 @@ Copy-paste configuration for **Claude Code** and other AI coding agents: `CLAUDE
 | [`templates/claude-md/`](templates/claude-md) | `CLAUDE.md` starters: generic, TypeScript/Node, Python | `CLAUDE.md` (repo root) |
 | [`hooks/`](hooks) | Block edits to secrets and lockfiles, block dangerous shell commands, auto-format on edit | `.claude/hooks/` + `.claude/settings.json` |
 | [`agents/`](agents) | Subagents: code reviewer, test writer, debugger | `.claude/agents/` |
-| [`skills/`](skills) | Skills: PR review, release notes | `.claude/skills/` |
+| [`skills/`](skills) | Skills: PR review, release notes, test writing, dependency upgrades, bug triage, docs updates | `.claude/skills/` |
 | [`commands/`](commands) | Slash commands: `/plan`, `/fix-issue`, `/catchup` | `.claude/commands/` |
 | [`prompts/`](prompts) | Prompts for planning, test-first fixes, getting unstuck | paste into chat |
+
+## Install only the skills (any agent)
+
+The skills in [`skills/`](skills) also work with the open [skills CLI](https://skills.sh) for Claude Code, Cursor, Codex and other agents:
+
+```
+npx skills add yeogreenji/claude-code-playbook
+```
 
 ## Install as a plugin (1 minute)
 
