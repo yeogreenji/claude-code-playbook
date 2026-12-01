@@ -144,6 +144,6 @@ All of the commands above, plus review and test-writing subagents and guardrail 
 
 ---
 
-**[Claude Code Playbook Pro](https://jihyunan.gumroad.com/l/claude-code-playbook-pro)** adds six commands, ten skills, twelve subagents, ten tested hooks and eight stack templates, with an installer that sets everything up in one command.
+**[Claude Code Playbook Pro](https://jihyunan.gumroad.com/l/claude-code-playbook-pro)** includes six commands, ten skills, twelve subagents, ten tested hooks and eight stack templates, with an installer that sets everything up in one command.
 
 *Unofficial. Not affiliated with Anthropic.*
