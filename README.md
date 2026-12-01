@@ -63,6 +63,11 @@ Want it installed and verified for you? **[Claude Code Playbook Pro](https://jih
 - 12 subagents, 10 skills, 6 slash commands, a 12-page workflow guide
 - 65 automated checks on the hooks and installer
 
+## Guides
+
+- [Claude Code hooks: 8 copy-paste examples](guides/claude-code-hooks-examples.md)
+- [A CLAUDE.md for Next.js (App Router)](guides/claude-md-for-nextjs.md)
+
 ## Why these defaults
 
 - **Hooks over instructions.** A rule in `CLAUDE.md` can be forgotten in a long session; a `PreToolUse` hook that exits with code 2 cannot. Put "never do X" rules in hooks.
