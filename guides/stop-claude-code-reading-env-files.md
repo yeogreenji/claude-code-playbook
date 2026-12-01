@@ -1,4 +1,5 @@
 ---
+image: /assets/pins/env-pin.png
 title: "How to stop Claude Code from reading or editing your .env files"
 description: "Two layers that keep secrets away from Claude Code: permission deny rules in settings.json and a PreToolUse hook that blocks edits and shell reads of .env, keys and lockfiles. Copy-paste config included."
 ---
@@ -86,5 +87,7 @@ echo '{"tool_input":{"command":"npm test"}}'            | .claude/hooks/guard-se
 
 A tested version of this guard ([`hooks/protect-files.sh`](../hooks/protect-files.sh)) is free in this repository, with `tests/test-hooks.sh`.
 **[Claude Code Playbook Pro](https://jihyunan.gumroad.com/l/claude-code-playbook-pro)** adds a secret scan before every commit, blocks for commits on main and `--no-verify`, 7 more hooks, and an installer that merges them into your existing settings.
+
+![Claude Code can read your .env: deny rules that help stop it](../assets/pins/env-pin.png)
 
 *Unofficial. Not affiliated with Anthropic.*

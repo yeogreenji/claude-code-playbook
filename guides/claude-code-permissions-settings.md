@@ -1,4 +1,5 @@
 ---
+image: /assets/pins/perm-pin.png
 title: "Claude Code permissions: a settings.json allow and deny list that stops the prompts"
 description: "How Claude Code permission rules work in settings.json (allow, ask, deny), which file to put them in, rule syntax for Bash, Read, Edit and WebFetch, and a copy-paste starter config for everyday development."
 ---
@@ -122,5 +123,7 @@ The hooks this guide refers to install in one step:
 ---
 
 **[Claude Code Playbook Pro](https://jihyunan.gumroad.com/l/claude-code-playbook-pro)** includes ten tested guardrail hooks, eight stack templates, and an installer that merges them into your existing `settings.json` without overwriting it.
+
+![A Claude Code allow and deny list in settings.json](../assets/pins/perm-pin.png)
 
 *Unofficial. Not affiliated with Anthropic.*

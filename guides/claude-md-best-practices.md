@@ -1,4 +1,5 @@
 ---
+image: /assets/pins/claudemd-pin.png
 title: "CLAUDE.md best practices: what to put in it, what to leave out, and a template"
 description: "How to write a CLAUDE.md file that Claude Code actually follows: where the files live, what belongs in them, what wastes context, how to import other files, and a short template you can copy."
 ---
@@ -100,5 +101,7 @@ That is about 25 lines. Most projects need no more than 60.
 ---
 
 **[Claude Code Playbook Pro](https://jihyunan.gumroad.com/l/claude-code-playbook-pro)** includes eight stack templates (Next.js, React + Vite, FastAPI, Django, Go, Rust, Java/Spring, monorepo), ten tested guardrail hooks, and an installer that detects your stack and sets everything up in one command.
+
+![What to put in CLAUDE.md](../assets/pins/claudemd-pin.png)
 
 *Unofficial. Not affiliated with Anthropic.*

@@ -1,4 +1,5 @@
 ---
+image: /assets/pins/hooks-pin.png
 title: "Claude Code hooks: 8 copy-paste examples"
 description: "Copy-paste Claude Code hooks that block edits to .env files and lockfiles, dangerous shell commands, commits on main and leaked API keys, with settings.json wiring and tests."
 ---
@@ -102,5 +103,7 @@ Block edits to migration files that are already committed (`git ls-files --error
 
 Hooks 1–3 are free in this repository, with a test script (`tests/test-hooks.sh`).
 Hooks 4–8, an installer that merges them into an existing `settings.json`, and a `doctor.sh` that checks your setup are in **[Claude Code Playbook Pro](https://jihyunan.gumroad.com/l/claude-code-playbook-pro)**: 10 hooks, 65 automated checks, 8 stack templates, 12 subagents.
+
+![8 Claude Code hooks to copy](../assets/pins/hooks-pin.png)
 
 *Unofficial. Not affiliated with Anthropic. Written November 2026; check the official hooks documentation for your Claude Code version.*
