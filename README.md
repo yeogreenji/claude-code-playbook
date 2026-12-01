@@ -82,6 +82,7 @@ Want it installed and verified for you? **[Claude Code Playbook Pro](https://jih
 - [Claude Code subagents: 5 examples](guides/claude-code-subagents-examples.md)
 - [How to stop Claude Code from reading or editing .env files](guides/stop-claude-code-reading-env-files.md)
 - [CLAUDE.md for Python and FastAPI](guides/claude-md-for-python-fastapi.md)
+- [CLAUDE.md for Go](guides/claude-md-for-go.md)
 - [Claude Code custom slash commands: 7 examples](guides/claude-code-slash-commands-examples.md)
 - [Claude Code permissions: a settings.json allow and deny list](guides/claude-code-permissions-settings.md)
 - [CLAUDE.md best practices and a template](guides/claude-md-best-practices.md)
