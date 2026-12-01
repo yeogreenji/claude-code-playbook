@@ -98,7 +98,7 @@ Want it installed and verified for you? **[Claude Code Playbook Pro](https://jih
 
 - **Hooks over instructions.** A rule in `CLAUDE.md` can be forgotten in a long session; a `PreToolUse` hook that exits with code 2 cannot. Put "never do X" rules in hooks.
 - **Short `CLAUDE.md`.** Commands, layout, and a handful of rules. Everything else costs context on every turn.
-- **Subagents for review.** A reviewer with read-only tools gives a second opinion without touching your files.
+- **Subagents for review.** A reviewer that is told not to edit gives a second opinion in its own context; it can still run commands such as `git diff`.
 
 ## Contributing
 
