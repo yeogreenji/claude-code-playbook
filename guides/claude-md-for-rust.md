@@ -47,7 +47,7 @@ Run `cargo fmt`, `cargo clippy --all-targets -- -D warnings`, and the tests for 
 
 ## Make the checks automatic
 
-- Run `cargo fmt` after every edit: the format-on-edit hook in [Claude Code hooks: 8 copy-paste examples](claude-code-hooks-examples.md) handles `.rs` files.
+- Format every edited `.rs` file: the format-on-edit hook in [Claude Code hooks: 8 copy-paste examples](claude-code-hooks-examples.md) runs `rustfmt` on it.
 - Run tests before Claude finishes: [Stop hook guide](claude-code-stop-hook-run-tests.md) (use `cargo clippy --all-targets -- -D warnings && cargo test` as the command).
 
 ## More templates
