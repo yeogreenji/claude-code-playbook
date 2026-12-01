@@ -68,6 +68,7 @@ Want it installed and verified for you? **[Claude Code Playbook Pro](https://jih
 - [Claude Code hooks: 8 copy-paste examples](guides/claude-code-hooks-examples.md)
 - [A CLAUDE.md for Next.js (App Router)](guides/claude-md-for-nextjs.md)
 - [Claude Code subagents: 5 examples](guides/claude-code-subagents-examples.md)
+- [How to stop Claude Code from reading or editing .env files](guides/stop-claude-code-reading-env-files.md)
 
 ## Why these defaults
 
