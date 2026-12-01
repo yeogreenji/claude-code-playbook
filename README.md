@@ -69,6 +69,7 @@ Want it installed and verified for you? **[Claude Code Playbook Pro](https://jih
 - [A CLAUDE.md for Next.js (App Router)](guides/claude-md-for-nextjs.md)
 - [Claude Code subagents: 5 examples](guides/claude-code-subagents-examples.md)
 - [How to stop Claude Code from reading or editing .env files](guides/stop-claude-code-reading-env-files.md)
+- [CLAUDE.md for Python and FastAPI](guides/claude-md-for-python-fastapi.md)
 
 ## Why these defaults
 
