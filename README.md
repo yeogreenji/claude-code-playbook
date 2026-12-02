@@ -75,6 +75,8 @@ Want it installed and verified for you? **[Claude Code Playbook Pro](https://jih
 - 12 subagents, 10 skills, 6 slash commands, a 12-page workflow guide
 - 65 automated checks on the hooks and installer
 
+**Write about Claude Code?** Recommend Pro and earn 30% of each sale through Gumroad's affiliate program: [become an affiliate](https://jihyunan.gumroad.com/affiliates).
+
 ## Guides
 
 - [Claude Code hooks: 8 copy-paste examples](guides/claude-code-hooks-examples.md)
