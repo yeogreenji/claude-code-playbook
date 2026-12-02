@@ -6,6 +6,8 @@ Copy-paste configuration for **Claude Code** and other AI coding agents: `CLAUDE
 
 **New here?** Start with the [guides](#guides): hooks, permissions, CLAUDE.md, skills, subagents, slash commands and MCP setup.
 
+**Check your config:** paste your `CLAUDE.md`, `settings.json` or `.mcp.json` into [AgentLint](https://yeogreenji.github.io/agent-lint/) (free, runs in the browser) to find leaked keys, broken hooks and risky permissions.
+
 **Want the full setup in one command?** [Claude Code Playbook Pro ($29)](https://jihyunan.gumroad.com/l/claude-code-playbook-pro): 10 tested hooks, 12 subagents, 10 skills, 8 stack templates and an installer that merges into your existing `settings.json`.
 
 ## What's inside
