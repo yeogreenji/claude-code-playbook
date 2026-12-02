@@ -94,6 +94,12 @@ Want it installed and verified for you? **[Claude Code Playbook Pro](https://jih
 - [Claude Code hooks not working? 10 causes and fixes](guides/claude-code-hooks-not-working.md)
 - [Make Claude Code run your tests before it says done (Stop hook)](guides/claude-code-stop-hook-run-tests.md)
 
+**한국어 가이드**
+
+- [클로드 코드 훅 설정: 위험 명령·.env 수정 자동 차단](guides/ko/claude-code-hooks-ko.md)
+- [클로드 코드 권한 설정: settings.json allow·deny 템플릿](guides/ko/claude-code-permissions-ko.md)
+- [CLAUDE.md 작성법과 스택별 템플릿](guides/ko/claude-md-guide-ko.md)
+
 ## Why these defaults
 
 - **Hooks over instructions.** A rule in `CLAUDE.md` can be forgotten in a long session; a `PreToolUse` hook that exits with code 2 cannot. Put "never do X" rules in hooks.
