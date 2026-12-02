@@ -68,14 +68,19 @@ The hooks ship with a test script that feeds them sample tool calls and checks t
 
 ## Pro edition
 
-Want it installed and verified for you? **[Claude Code Playbook Pro](https://jihyunan.gumroad.com/l/claude-code-playbook-pro)** ($29) adds:
+Everything above is free and stays free. Pro is for people who would rather not wire it up by hand.
 
-- `install.sh`: one command, detects your stack and test command, merges into an existing `settings.json` without touching your own hooks (backup kept)
-- `doctor.sh`: finds broken hook paths, invalid JSON, tracked `.env` files, slow or failing tests
-- 10 hooks (7 more: secret scan before commit, run tests when the agent stops, block commits to main, block `--no-verify`, migration guard, session context, notifications)
-- `CLAUDE.md` templates for Next.js, React + Vite, Django, FastAPI, Go, Rust, Java/Spring, monorepo
-- 12 subagents, 10 skills, 6 slash commands, a 12-page workflow guide
-- 65 automated checks on the hooks and installer
+| | Free (this repo) | [Pro ($29, one-time)](https://jihyunan.gumroad.com/l/claude-code-playbook-pro) |
+|---|---|---|
+| Hooks | 3 (protect secrets/lockfiles, block dangerous shell, format on edit) | 10: adds secret scan before commit, run tests when the agent stops, block commits to main, block `--no-verify`, migration guard, session context, notifications |
+| `CLAUDE.md` templates | generic, TypeScript/Node, Python | Next.js, React + Vite, Django, FastAPI, Go, Rust, Java/Spring, monorepo |
+| Subagents / skills / commands | 3 / 6 / 3 | 12 / 10 / 6 |
+| Setup | copy files yourself | `install.sh`: detects your stack and test command, merges into an existing `settings.json` without touching your own hooks (backup kept) |
+| Troubleshooting | – | `doctor.sh`: finds broken hook paths, invalid JSON, tracked `.env` files, slow or failing tests |
+| Tests | – | 65 automated checks on the hooks and installer |
+| Guide | web guides below | 12-page workflow guide (PDF) |
+
+Not sure? Use the free version first. If the hooks save you one bad commit or a leaked key, Pro adds the rest in one command.
 
 **Write about Claude Code?** Recommend Pro and earn 30% of each sale through Gumroad's affiliate program: [become an affiliate](https://jihyunan.gumroad.com/affiliates).
 
