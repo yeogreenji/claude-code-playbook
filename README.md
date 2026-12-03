@@ -15,7 +15,7 @@ Copy-paste configuration for **Claude Code** and other AI coding agents: `CLAUDE
 | Folder | What it is | Where it goes in your project |
 |---|---|---|
 | [`templates/claude-md/`](templates/claude-md) | `CLAUDE.md` starters: generic, TypeScript/Node, Python | `CLAUDE.md` (repo root) |
-| [`hooks/`](hooks) | Block edits to secrets and lockfiles, block dangerous shell commands, auto-format on edit | `.claude/hooks/` + `.claude/settings.json` |
+| [`hooks/`](hooks) | Block edits to secrets and lockfiles, stop the agent reading `.env` and keys, block dangerous shell commands, auto-format on edit | `.claude/hooks/` + `.claude/settings.json` |
 | [`agents/`](agents) | Subagents: code reviewer, test writer, debugger | `.claude/agents/` |
 | [`skills/`](skills) | Skills: PR review, release notes, test writing, dependency upgrades, bug triage, docs updates | `.claude/skills/` |
 | [`commands/`](commands) | Slash commands: `/plan`, `/fix-issue`, `/catchup` | `.claude/commands/` |
@@ -63,7 +63,7 @@ The hooks need `jq` (`brew install jq` / `apt install jq`).
 The hooks ship with a test script that feeds them sample tool calls and checks that they block or allow as expected:
 
 ```bash
-./tests/test-hooks.sh   # 16 passed, 0 failed
+./tests/test-hooks.sh   # 21 passed, 0 failed
 ```
 
 ## Pro edition
@@ -72,7 +72,7 @@ Everything above is free and stays free. Pro is for people who would rather not 
 
 | | Free (this repo) | [Pro ($29, one-time)](https://jihyunan.gumroad.com/l/claude-code-playbook-pro) |
 |---|---|---|
-| Hooks | 3 (protect secrets/lockfiles, block dangerous shell, format on edit) | 10: adds secret scan before commit, run tests when the agent stops, block commits to main, block `--no-verify`, migration guard, session context, notifications |
+| Hooks | 4 (protect secrets/lockfiles, deny reading secrets, block dangerous shell, format on edit) | 10: adds secret scan before commit, run tests when the agent stops, block commits to main, block `--no-verify`, migration guard, session context, notifications |
 | `CLAUDE.md` templates | generic, TypeScript/Node, Python | Next.js, React + Vite, Django, FastAPI, Go, Rust, Java/Spring, monorepo |
 | Subagents / skills / commands | 3 / 6 / 3 | 12 / 10 / 6 |
 | Setup | copy files yourself | `install.sh`: detects your stack and test command, merges into an existing `settings.json` without touching your own hooks (backup kept) |
