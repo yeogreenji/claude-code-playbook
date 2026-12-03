@@ -8,7 +8,7 @@ Copy-paste configuration for **Claude Code** and other AI coding agents: `CLAUDE
 
 **Check your config:** paste your `CLAUDE.md`, `settings.json` or `.mcp.json` into [AgentLint](https://yeogreenji.github.io/agent-lint/) (free, runs in the browser) to find leaked keys, broken hooks and risky permissions.
 
-**Want the full setup in one command?** [Claude Code Playbook Pro ($29)](https://jihyunan.gumroad.com/l/claude-code-playbook-pro): 10 tested hooks, 12 subagents, 10 skills, 8 stack templates and an installer that merges into your existing `settings.json`.
+**Want the full setup in one command?** [Claude Code Playbook Pro ($29)](https://jihyunan.gumroad.com/l/claude-code-playbook-pro): 11 tested hooks, 12 subagents, 10 skills, 8 stack templates and an installer that merges into your existing `settings.json`.
 
 ## What's inside
 
@@ -72,7 +72,7 @@ Everything above is free and stays free. Pro is for people who would rather not 
 
 | | Free (this repo) | [Pro ($29, one-time)](https://jihyunan.gumroad.com/l/claude-code-playbook-pro) |
 |---|---|---|
-| Hooks | 4 (protect secrets/lockfiles, deny reading secrets, block dangerous shell, format on edit) | 10: adds secret scan before commit, run tests when the agent stops, block commits to main, block `--no-verify`, migration guard, session context, notifications |
+| Hooks | 4 (protect secrets/lockfiles, deny reading secrets, block dangerous shell, format on edit) | 11: adds secret scan before commit, run tests when the agent stops, block commits to main, block `--no-verify`, migration guard, session context, notifications |
 | `CLAUDE.md` templates | generic, TypeScript/Node, Python | Next.js, React + Vite, Django, FastAPI, Go, Rust, Java/Spring, monorepo |
 | Subagents / skills / commands | 3 / 6 / 3 | 12 / 10 / 6 |
 | Setup | copy files yourself | `install.sh`: detects your stack and test command, merges into an existing `settings.json` without touching your own hooks (backup kept) |
