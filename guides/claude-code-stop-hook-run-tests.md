@@ -89,6 +89,6 @@ With a failing test and uncommitted changes, the first line should print the fai
 
 ---
 
-**[Claude Code Playbook Pro](https://jihyunan.gumroad.com/l/claude-code-playbook-pro)** includes a configurable version of this hook (test command and timeout set per project), nine more tested guardrail hooks, and an installer that merges them into your existing `settings.json`.
+**[Claude Code Playbook Pro](https://studioyeodan.gumroad.com/l/claude-code-playbook-pro)** includes a configurable version of this hook (test command and timeout set per project), nine more tested guardrail hooks, and an installer that merges them into your existing `settings.json`.
 
 *Unofficial. Not affiliated with Anthropic. Written December 2026; check the official hooks documentation for your Claude Code version.*

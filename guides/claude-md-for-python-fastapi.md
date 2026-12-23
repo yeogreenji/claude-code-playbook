@@ -59,6 +59,6 @@ Rules like "never edit `.env`" or "never edit an applied migration" are better a
 
 ---
 
-**[Claude Code Playbook Pro](https://jihyunan.gumroad.com/l/claude-code-playbook-pro)** includes this FastAPI template plus Django, Next.js, React + Vite, Go, Rust, Java/Spring and monorepo templates, a migration guard hook, and an installer that detects your stack and sets everything up in one command.
+**[Claude Code Playbook Pro](https://studioyeodan.gumroad.com/l/claude-code-playbook-pro)** includes this FastAPI template plus Django, Next.js, React + Vite, Go, Rust, Java/Spring and monorepo templates, a migration guard hook, and an installer that detects your stack and sets everything up in one command.
 
 *Unofficial. Not affiliated with Anthropic.*

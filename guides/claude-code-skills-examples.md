@@ -142,6 +142,6 @@ The PR review and release notes skills, plus review and test subagents and plann
 
 ---
 
-**[Claude Code Playbook Pro](https://jihyunan.gumroad.com/l/claude-code-playbook-pro)** includes ten skills, twelve subagents, six commands, ten tested guardrail hooks and eight stack templates, with an installer that sets everything up in one command.
+**[Claude Code Playbook Pro](https://studioyeodan.gumroad.com/l/claude-code-playbook-pro)** includes ten skills, twelve subagents, six commands, ten tested guardrail hooks and eight stack templates, with an installer that sets everything up in one command.
 
 *Unofficial. Not affiliated with Anthropic.*

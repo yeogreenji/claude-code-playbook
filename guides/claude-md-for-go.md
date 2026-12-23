@@ -62,6 +62,6 @@ A rule in CLAUDE.md is a reminder. A hook enforces it:
 
 ---
 
-**[Claude Code Playbook Pro](https://jihyunan.gumroad.com/l/claude-code-playbook-pro)** includes Go, Rust, Java/Spring, Django, FastAPI, Next.js, React + Vite and monorepo templates, ten tested guardrail hooks, and an installer that detects your stack and sets everything up in one command.
+**[Claude Code Playbook Pro](https://studioyeodan.gumroad.com/l/claude-code-playbook-pro)** includes Go, Rust, Java/Spring, Django, FastAPI, Next.js, React + Vite and monorepo templates, ten tested guardrail hooks, and an installer that detects your stack and sets everything up in one command.
 
 *Unofficial. Not affiliated with Anthropic.*

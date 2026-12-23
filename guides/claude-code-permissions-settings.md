@@ -122,7 +122,7 @@ The hooks this guide refers to install in one step:
 
 ---
 
-**[Claude Code Playbook Pro](https://jihyunan.gumroad.com/l/claude-code-playbook-pro)** includes ten tested guardrail hooks, eight stack templates, and an installer that merges them into your existing `settings.json` without overwriting it.
+**[Claude Code Playbook Pro](https://studioyeodan.gumroad.com/l/claude-code-playbook-pro)** includes ten tested guardrail hooks, eight stack templates, and an installer that merges them into your existing `settings.json` without overwriting it.
 
 ![A Claude Code allow and deny list in settings.json](../assets/pins/perm-pin.png)
 

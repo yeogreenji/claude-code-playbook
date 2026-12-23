@@ -55,6 +55,6 @@ Aim for under 60 lines. When Claude makes the same mistake twice, add one line. 
 ---
 
 The free repository has generic, TypeScript/Node and Python templates in [`templates/claude-md/`](../templates/claude-md).
-**[Claude Code Playbook Pro](https://jihyunan.gumroad.com/l/claude-code-playbook-pro)** adds templates for Next.js, React + Vite, Django, FastAPI, Go, Rust, Java/Spring and monorepos, plus an installer that detects your stack and sets it up in one command.
+**[Claude Code Playbook Pro](https://studioyeodan.gumroad.com/l/claude-code-playbook-pro)** adds templates for Next.js, React + Vite, Django, FastAPI, Go, Rust, Java/Spring and monorepos, plus an installer that detects your stack and sets it up in one command.
 
 *Unofficial. Not affiliated with Anthropic.*

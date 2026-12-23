@@ -62,6 +62,6 @@ Run the type check, lint, and the tests for the files you changed, and report th
 
 ---
 
-**[Claude Code Playbook Pro](https://jihyunan.gumroad.com/l/claude-code-playbook-pro)** includes React + Vite, Next.js, Django, FastAPI, Go, Rust, Java/Spring and monorepo templates, ten tested guardrail hooks, and an installer that detects your stack and sets everything up in one command.
+**[Claude Code Playbook Pro](https://studioyeodan.gumroad.com/l/claude-code-playbook-pro)** includes React + Vite, Next.js, Django, FastAPI, Go, Rust, Java/Spring and monorepo templates, ten tested guardrail hooks, and an installer that detects your stack and sets everything up in one command.
 
 *Unofficial. Not affiliated with Anthropic.*

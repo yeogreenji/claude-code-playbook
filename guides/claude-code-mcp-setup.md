@@ -114,6 +114,6 @@ An MCP server runs with your user's access (stdio) or receives what Claude sends
 
 ---
 
-**[Claude Code Playbook Pro](https://jihyunan.gumroad.com/l/claude-code-playbook-pro)** includes ten tested guardrail hooks (dangerous-command blocking, secret scanning, protected files), twelve subagents, ten skills and eight stack templates, with an installer that merges everything into your existing settings.
+**[Claude Code Playbook Pro](https://studioyeodan.gumroad.com/l/claude-code-playbook-pro)** includes ten tested guardrail hooks (dangerous-command blocking, secret scanning, protected files), twelve subagents, ten skills and eight stack templates, with an installer that merges everything into your existing settings.
 
 *Unofficial. Not affiliated with Anthropic. Written December 2026; check the official MCP documentation for your Claude Code version.*

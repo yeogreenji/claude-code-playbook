@@ -77,6 +77,6 @@ Adjust the commands for your tool: `nx affected -t test` in Nx, `yarn workspace 
 
 ---
 
-**[Claude Code Playbook Pro](https://jihyunan.gumroad.com/l/claude-code-playbook-pro)** includes a monorepo template plus seven stack templates (Next.js, React + Vite, FastAPI, Django, Go, Rust, Java/Spring), ten tested guardrail hooks, and an installer that detects your stack and sets everything up in one command.
+**[Claude Code Playbook Pro](https://studioyeodan.gumroad.com/l/claude-code-playbook-pro)** includes a monorepo template plus seven stack templates (Next.js, React + Vite, FastAPI, Django, Go, Rust, Java/Spring), ten tested guardrail hooks, and an installer that detects your stack and sets everything up in one command.
 
 *Unofficial. Not affiliated with Anthropic.*

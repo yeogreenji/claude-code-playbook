@@ -59,6 +59,6 @@ Run `cargo fmt`, `cargo clippy --all-targets -- -D warnings`, and the tests for 
 
 ---
 
-**[Claude Code Playbook Pro](https://jihyunan.gumroad.com/l/claude-code-playbook-pro)** includes Rust, Go, Java/Spring, Django, FastAPI, Next.js, React + Vite and monorepo templates, ten tested guardrail hooks, and an installer that detects your stack and sets everything up in one command.
+**[Claude Code Playbook Pro](https://studioyeodan.gumroad.com/l/claude-code-playbook-pro)** includes Rust, Go, Java/Spring, Django, FastAPI, Next.js, React + Vite and monorepo templates, ten tested guardrail hooks, and an installer that detects your stack and sets everything up in one command.
 
 *Unofficial. Not affiliated with Anthropic.*

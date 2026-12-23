@@ -130,6 +130,6 @@ More copy-paste examples: [Claude Code hooks: 8 examples](claude-code-hooks-exam
 
 ---
 
-**[Claude Code Playbook Pro](https://jihyunan.gumroad.com/l/claude-code-playbook-pro)** includes ten guardrail hooks with 65 automated checks, a `doctor.sh` that checks your settings, hook scripts and tools, and an installer that merges hooks into your existing `settings.json`.
+**[Claude Code Playbook Pro](https://studioyeodan.gumroad.com/l/claude-code-playbook-pro)** includes ten guardrail hooks with 65 automated checks, a `doctor.sh` that checks your settings, hook scripts and tools, and an installer that merges hooks into your existing `settings.json`.
 
 *Unofficial. Not affiliated with Anthropic. Written December 2026; check the official hooks documentation for your Claude Code version.*

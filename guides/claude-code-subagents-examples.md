@@ -71,6 +71,6 @@ Copy the files into `.claude/agents/`, or install the plugin from Claude Code:
 
 ---
 
-Agents 1–3 are free in this repository. **[Claude Code Playbook Pro](https://jihyunan.gumroad.com/l/claude-code-playbook-pro)** has 12 subagents (security reviewer, migration planner, performance profiler, dependency upgrader, API designer, incident investigator, UI reviewer, refactorer, docs writer and more), 10 tested hooks and a one-command installer.
+Agents 1–3 are free in this repository. **[Claude Code Playbook Pro](https://studioyeodan.gumroad.com/l/claude-code-playbook-pro)** has 12 subagents (security reviewer, migration planner, performance profiler, dependency upgrader, API designer, incident investigator, UI reviewer, refactorer, docs writer and more), 10 tested hooks and a one-command installer.
 
 *Unofficial. Not affiliated with Anthropic.*

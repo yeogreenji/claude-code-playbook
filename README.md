@@ -8,7 +8,7 @@ Copy-paste configuration for **Claude Code** and other AI coding agents: `CLAUDE
 
 **Check your config:** paste your `CLAUDE.md`, `settings.json` or `.mcp.json` into [AgentLint](https://yeogreenji.github.io/agent-lint/) (free, runs in the browser) to find leaked keys, broken hooks and risky permissions.
 
-**Want the full setup in one command?** [Claude Code Playbook Pro ($29)](https://jihyunan.gumroad.com/l/claude-code-playbook-pro): 11 tested hooks, 12 subagents, 10 skills, 8 stack templates and an installer that merges into your existing `settings.json`.
+**Want the full setup in one command?** [Claude Code Playbook Pro ($29)](https://studioyeodan.gumroad.com/l/claude-code-playbook-pro): 11 tested hooks, 12 subagents, 10 skills, 8 stack templates and an installer that merges into your existing `settings.json`.
 
 ## What's inside
 
@@ -70,7 +70,7 @@ The hooks ship with a test script that feeds them sample tool calls and checks t
 
 Everything above is free and stays free. Pro is for people who would rather not wire it up by hand.
 
-| | Free (this repo) | [Pro ($29, one-time)](https://jihyunan.gumroad.com/l/claude-code-playbook-pro) |
+| | Free (this repo) | [Pro ($29, one-time)](https://studioyeodan.gumroad.com/l/claude-code-playbook-pro) |
 |---|---|---|
 | Hooks | 4 (protect secrets/lockfiles, deny reading secrets, block dangerous shell, format on edit) | 11: adds secret scan before commit, run tests when the agent stops, block commits to main, block `--no-verify`, migration guard, session context, notifications |
 | `CLAUDE.md` templates | generic, TypeScript/Node, Python | Next.js, React + Vite, Django, FastAPI, Go, Rust, Java/Spring, monorepo |
@@ -82,7 +82,7 @@ Everything above is free and stays free. Pro is for people who would rather not 
 
 Not sure? Use the free version first. If the hooks save you one bad commit or a leaked key, Pro adds the rest in one command.
 
-**Write about Claude Code?** Recommend Pro and earn 30% of each sale through Gumroad's affiliate program: [become an affiliate](https://jihyunan.gumroad.com/affiliates).
+**Write about Claude Code?** Recommend Pro and earn 30% of each sale through Gumroad's affiliate program: [become an affiliate](https://studioyeodan.gumroad.com/affiliates).
 
 ## Guides
 

@@ -100,7 +100,7 @@ That is about 25 lines. Most projects need no more than 60.
 
 ---
 
-**[Claude Code Playbook Pro](https://jihyunan.gumroad.com/l/claude-code-playbook-pro)** includes eight stack templates (Next.js, React + Vite, FastAPI, Django, Go, Rust, Java/Spring, monorepo), ten tested guardrail hooks, and an installer that detects your stack and sets everything up in one command.
+**[Claude Code Playbook Pro](https://studioyeodan.gumroad.com/l/claude-code-playbook-pro)** includes eight stack templates (Next.js, React + Vite, FastAPI, Django, Go, Rust, Java/Spring, monorepo), ten tested guardrail hooks, and an installer that detects your stack and sets everything up in one command.
 
 ![What to put in CLAUDE.md](../assets/pins/claudemd-pin.png)
 

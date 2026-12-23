@@ -203,7 +203,7 @@ echo '{"stop_hook_active":true}' \
 
 ---
 
-**[Claude Code Playbook Pro](https://jihyunan.gumroad.com/l/claude-code-playbook-pro)** 에는 이 페이지의 훅을 포함한 시험된 안전장치 훅 10종, 스택별 CLAUDE.md 템플릿 8종, 서브에이전트 12종, 설치 스크립트가 들어 있습니다(영문).
+**[Claude Code Playbook Pro](https://studioyeodan.gumroad.com/l/claude-code-playbook-pro)** 에는 이 페이지의 훅을 포함한 시험된 안전장치 훅 10종, 스택별 CLAUDE.md 템플릿 8종, 서브에이전트 12종, 설치 스크립트가 들어 있습니다(영문).
 
 [영문 가이드 전체 보기](https://yeogreenji.github.io/claude-code-playbook/)
 
